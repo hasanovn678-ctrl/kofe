@@ -1,0 +1,94 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+header {
+  width: 100%;
+  min-height: 729px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  padding: 0 8%;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 0;
+  color: #ffffff;
+  width: 100%;
+}
+
+header img {
+  height: 50px;
+  width: auto;
+  display: block;
+}
+
+header nav ul {
+  display: flex;
+  list-style: none;
+  gap: 32px;
+}
+
+header nav ul li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+header nav ul li a:hover {
+  color: #d4a373;
+}
+
+.header > div:last-child {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.header > div:last-child svg {
+  font-size: 24px;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.header-div {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  max-width: 480px;
+  color: #ffffff;
+}
+
+.header-div h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+.header-div p {
+  font-size: 16px;
+  color: #cccccc;
+  line-height: 1.5;
+  margin-bottom: 28px;
+}
+
+.header-div button {
+  background-color: #d9532f;
+  color: #ffffff;
+  padding: 12px 32px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
