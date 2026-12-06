@@ -11,7 +11,7 @@ function Header() {
       <header style={{ backgroundImage: `url(${hero})` }}>
         <div className="header">
 
-<Link to="/">
+        <Link to="/">
           <div>
             <img src={rasm} alt="Logo" />
           </div>
